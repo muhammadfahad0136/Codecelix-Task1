@@ -1,0 +1,309 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #154913;
+  color: white;
+  line-height: 1.6;
+}
+
+
+
+section {
+  padding: 80px 10%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title h2 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.section-title p {
+  color: #cbd5e1;
+}
+
+.btn {
+  display: inline-block;
+  background: #53eb25b0;
+  color: rgb(232, 238, 231);
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #54ec2e;
+}
+
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 10%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #3ae61093;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: rgba(114, 49, 235, 0.877);
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: black;
+}
+
+
+
+.hero {
+  min-height: 100vh;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 80px 10%;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-size: 58px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  color: rgb(206, 191, 191);
+  margin-bottom: 30px;
+}
+
+.hero-image {
+  flex: 1;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.trust-badges {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.trust-badges span {
+  background: #518147;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+
+
+.service-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.service-card {
+  background: #3c5f35;
+  padding: 30px;
+  border-radius: 15px;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+}
+
+.service-card i {
+  font-size: 40px;
+  color: #30e403c9;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  margin-bottom: 15px;
+}
+
+
+
+.why-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.why-card {
+  background: #3c5f35;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.why-card i {
+  font-size: 40px;
+  color: #30e403c9;
+  margin-bottom: 15px;
+}
+
+
+
+.portfolio-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.portfolio-card {
+  background: #3c5f35;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.portfolio-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.portfolio-content {
+  padding: 20px;
+}
+
+.portfolio-content span {
+  color: #30e403c9;
+  font-weight: bold;
+}
+
+
+
+.testimonial-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.testimonial-card {
+  background: #3c5f35;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+.stars {
+  color: gold;
+  margin: 10px 0;
+  font-size: 20px;
+}
+
+
+
+.contact-form {
+  max-width: 700px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgb(13, 36, 8);
+  color: white;
+}
+
+.contact-form textarea {
+  resize: none;
+}
+
+
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #3ae61093;
+}
+
+
+
+@media (max-width: 900px) {
+
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 42px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .trust-badges {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+
+  section {
+    padding: 60px 5%;
+  }
+
+  .hero-text h1 {
+    font-size: 34px;
+  }
+
+  .section-title h2 {
+    font-size: 30px;
+  }
+}
